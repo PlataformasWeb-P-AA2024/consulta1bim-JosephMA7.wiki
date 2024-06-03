@@ -1,4 +1,4 @@
-#Instalación de MongoDB
+# Instalación de MongoDB
 1. **Descarga MongoDB:**
 * Visita el sitio web oficial de MongoDB (https://www.mongodb.com/try/download/community) y descarga la versión adecuada para tu sistema operativo.
 2. **Instalación:**
