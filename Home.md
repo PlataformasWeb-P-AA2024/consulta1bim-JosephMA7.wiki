@@ -38,9 +38,9 @@
 * **db.<nombre_de_la_coleccion>.find():** Muestra todos los documentos en la colección especificada.
 
 6. **Bibliografías**
-https://www.mongodb.com/try/download/community-kubernetes-operator
-https://www.mongodb.com/try/download/shell
-https://kinsta.com/es/blog/crear-base-de-datos-mongodb/
+* https://www.mongodb.com/try/download/community-kubernetes-operator
+* https://www.mongodb.com/try/download/shell
+* https://kinsta.com/es/blog/crear-base-de-datos-mongodb/
 
 
 
